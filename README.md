@@ -13,6 +13,20 @@
 
 [完整发行说明](https://github.com/HWMiiii/differential-geometry-and-general-relativity-reader/releases/tag/v1.0.0) · [下载文件的 SHA-256 清单](https://github.com/HWMiiii/differential-geometry-and-general-relativity-reader/releases/download/v1.0.0/SHA256SUMS.txt)
 
+## 使用界面
+
+**Windows 便携版**　展开首页目录可以直接选节。下图右侧是附录 §I.1「主纤维丛」的整节阅读界面，图 I-1 下方可分别查看下册印刷页码和合订 PDF 页码。点击截图可查看大图。
+
+| 从目录选节 | 阅读讲解与原图 |
+| --- | --- |
+| [![Windows 首页展开上册第 1 章，§1.3 后紧接第一章习题补讲](docs/screenshots/windows-home.png)](docs/screenshots/windows-home.png) | [![Windows 阅读附录 §I.1，图 I-1 的页码链接为下册印 253／PDF 1083](docs/screenshots/windows-reading.png)](docs/screenshots/windows-reading.png) |
+
+**Android 签名版**　以下画面截自 Android 15 模拟器。搜索框里可以直接输入式号，点正文里的公式可查看并复制 LaTeX，点插图可放大查看图注。
+
+| 搜索式号 J-6-11 | 查看公式的 LaTeX | 放大图 1-1「复合映射」 |
+| --- | --- | --- |
+| [![Android 软键盘输入 J-6-11，搜索结果定位到附录 §J.6](docs/screenshots/android-search.png)](docs/screenshots/android-search.png) | [![Android 公式原文窗口，提供复制 LaTeX 按钮](docs/screenshots/android-latex.png)](docs/screenshots/android-latex.png) | [![Android 查看复合映射原图，图下保留图注](docs/screenshots/android-figure.png)](docs/screenshots/android-figure.png) |
+
 ## 怎么读
 
 首页按“册 → 章或附录 → 节”展开。点节名即可阅读，也可直达讲解、笔记或习题。可以按节号、题号、公式编号或词语搜索，点击公式查看和复制 LaTeX，放大原图，展开或收起解答。摘录、截图和打印均可使用。阅读位置、主题、字号和作答保存在本机，学习状态由读者自行确认。
